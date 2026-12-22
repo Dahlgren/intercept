@@ -37,47 +37,47 @@ class CfgFunctions {
 #define EH_CLASS_DEF(x,y) class Extended_##y##_EventHandlers { \
     class All { \
         class Intercept { \
-            y = QUOTE([ARR_2('x', _this)] call (uiNamespace getVariable 'intercept_fnc_event');); \
+            y = QUOTE([ARR_2('x',_this)] call (uiNamespace getVariable 'intercept_fnc_event');); \
         }; \
     }; \
 }
 
-EH_CLASS_DEF(anim_changed,animChanged);
-EH_CLASS_DEF(anim_done,animDone);
-EH_CLASS_DEF(anim_state_changed,animStateChanged);
-EH_CLASS_DEF(container_closed,containerClosed);
-EH_CLASS_DEF(container_opened,containerOpened);
-EH_CLASS_DEF(controls_shifted,controlsShifted);
-EH_CLASS_DEF(dammaged,dammaged);
-EH_CLASS_DEF(engine,engine);
-EH_CLASS_DEF(epe_contact,epeContact);
-EH_CLASS_DEF(epe_contact_end,epeContactEnd);
-EH_CLASS_DEF(epe_contact_start,epeContactStart);
-EH_CLASS_DEF(explosion,explosion);
-EH_CLASS_DEF(fired,firedBIS);
-EH_CLASS_DEF(fired_near,firedNear);
-EH_CLASS_DEF(fuel,fuel);
-EH_CLASS_DEF(gear,gear);
-EH_CLASS_DEF(get_in,getIn);
-EH_CLASS_DEF(get_out,getOut);
-EH_CLASS_DEF(handle_heal,handleHeal);
-EH_CLASS_DEF(hit,hit);
-EH_CLASS_DEF(hit_part,hitPart);
-EH_CLASS_DEF(init,init);
-EH_CLASS_DEF(incoming_missile,incomingMissile);
-EH_CLASS_DEF(inventory_closed,inventoryClosed);
-EH_CLASS_DEF(inventory_opened,inventoryOpened);
-EH_CLASS_DEF(killed,killed);
-EH_CLASS_DEF(landed_touch_down,landedTouchDown);
-EH_CLASS_DEF(landed_stopped,landedStopped);
-EH_CLASS_DEF(local,local);
-EH_CLASS_DEF(put,put);
-EH_CLASS_DEF(respawn,respawn);
-EH_CLASS_DEF(seat_switched,seatSwitched);
-EH_CLASS_DEF(sound_played,soundPlayed);
-EH_CLASS_DEF(take,take);
-EH_CLASS_DEF(weapon_assembled,weaponAssembled);
-EH_CLASS_DEF(weapon_disassembled,weaponDisassembled);
+EH_CLASS_DEF(anim_changed,AnimChanged);
+EH_CLASS_DEF(anim_done,AnimDone);
+EH_CLASS_DEF(anim_state_changed,AnimStateChanged);
+EH_CLASS_DEF(container_closed,ContainerClosed);
+EH_CLASS_DEF(container_opened,ContainerOpened);
+EH_CLASS_DEF(controls_shifted,ControlsShifted);
+EH_CLASS_DEF(dammaged,Dammaged);
+EH_CLASS_DEF(engine,Engine);
+EH_CLASS_DEF(epe_contact,EpeContact);
+EH_CLASS_DEF(epe_contact_end,EpeContactEnd);
+EH_CLASS_DEF(epe_contact_start,EpeContactStart);
+EH_CLASS_DEF(explosion,Explosion);
+EH_CLASS_DEF(fired,FiredBIS);
+EH_CLASS_DEF(fired_near,FiredNear);
+EH_CLASS_DEF(fuel,Fuel);
+EH_CLASS_DEF(gear,Gear);
+EH_CLASS_DEF(get_in,GetIn);
+EH_CLASS_DEF(get_out,GetOut);
+EH_CLASS_DEF(handle_heal,HandleHeal);
+EH_CLASS_DEF(hit,Hit);
+EH_CLASS_DEF(hit_part,HitPart);
+EH_CLASS_DEF(init,Init);
+EH_CLASS_DEF(incoming_missile,IncomingMissile);
+EH_CLASS_DEF(inventory_closed,InventoryClosed);
+EH_CLASS_DEF(inventory_opened,InventoryOpened);
+EH_CLASS_DEF(killed,Killed);
+EH_CLASS_DEF(landed_touch_down,LandedTouchDown);
+EH_CLASS_DEF(landed_stopped,LandedStopped);
+EH_CLASS_DEF(local,Local);
+EH_CLASS_DEF(put,Put);
+EH_CLASS_DEF(respawn,Respawn);
+EH_CLASS_DEF(seat_switched,SeatSwitched);
+EH_CLASS_DEF(sound_played,SoundPlayed);
+EH_CLASS_DEF(take,Take);
+EH_CLASS_DEF(weapon_assembled,WeaponAssembled);
+EH_CLASS_DEF(weapon_disassembled,WeaponDisassembled);
 
 // These events don't have XEH on CBA yet
 //EH_CLASS_DEF(handle_damage,handleDamage);

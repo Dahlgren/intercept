@@ -35,7 +35,7 @@ diag_log text format["Intercept Invoker test result: %1 == %2", _res, profileNam
 
 
 if(intercept_invoker_ok) then {
-    intercept_fnc_signal = compileFinal preProcessFileLineNumbers "\z\intercept\rv\addons\core\signal.sqf";
+    intercept_fnc_signal = compileFinal preprocessFileLineNumbers "\z\intercept\rv\addons\core\signal.sqf";
 
     addMissionEventHandler ["EachFrame", "interceptOnFrame"]; //Register our PFH
 
