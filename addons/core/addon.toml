@@ -1,0 +1,6 @@
+# The addon prefix is z\intercept\rv\addons\core, plugins and scripts rely on it
+ignore_pboprefix = true
+
+[sqfc]
+# Intercept registers its SQF commands at runtime, so ship plain SQF only
+exclude = ["*.sqf"]

@@ -1,0 +1,17 @@
+name: interceptSignal
+description: Sends a signal to an Intercept plugin. Registered in src/host/invoker/invoker.cpp.
+syntax:
+- call: !Binary
+  - target
+  - args
+  ret:
+    - Boolean
+    - Whether the signal was handled
+  params:
+    - name: target
+      type: ArrayUnknown
+    - name: args
+      type: ArrayUnknown
+argument_loc: Local
+effect_loc: Local
+examples: []

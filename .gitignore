@@ -34,3 +34,9 @@ build-win64/
 build-win32/
 build-linux64/
 *.tlog
+
+# HEMTT
+.hemttout/
+releases/
+*.hemttprivatekey
+*.biprivatekey

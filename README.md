@@ -13,7 +13,7 @@ The Intercept library also provides raw C bindings to the C++ versions of SQF fu
 
 Download the latest `@intercept` build from the [CI workflow artifacts](https://github.com/intercept/intercept/actions/workflows/ci.yml) and install it like any other Arma 3 mod: place the `@intercept` folder next to your Arma 3 executable, together with [CBA](https://github.com/CBATeam/CBA_A3/releases). The [Getting Started guide](https://github.com/intercept/intercept/wiki/Getting-Started) covers building and installing a plugin.
 
-To build from source: CMake builds the host/client libraries and [HEMTT](https://github.com/BrettMayson/HEMTT) (`hemtt build --release`) builds the `@intercept` mod — [`.github/workflows/ci.yml`](.github/workflows/ci.yml) has the exact commands.
+To build from source: CMake builds the host/client libraries and [HEMTT](https://github.com/BrettMayson/HEMTT) (`hemtt release --no-bin`) builds the `@intercept` mod — [`.github/workflows/ci.yml`](.github/workflows/ci.yml) has the exact commands.
 
 ## Technical Details
 

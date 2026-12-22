@@ -1,0 +1,17 @@
+name: interceptEvent
+description: Dispatches an event to the Intercept host. Registered in src/host/invoker/invoker.cpp.
+syntax:
+- call: !Binary
+  - name
+  - args
+  ret:
+    - Boolean
+    - Whether the event was dispatched
+  params:
+    - name: name
+      type: String
+    - name: args
+      type: ArrayUnknown
+argument_loc: Local
+effect_loc: Local
+examples: []

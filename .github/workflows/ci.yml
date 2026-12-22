@@ -9,17 +9,20 @@ jobs:
       - name: git checkout
         uses: actions/checkout@v7
 
-      - name: HEMTT build
-        uses: docker://hemtt/hemtt:0.7.6
+      - name: Setup HEMTT
+        uses: arma-actions/hemtt@v1
         with:
-          entrypoint: hemtt
-          args: build --release
+          version: v1.24.0
+
+      - name: HEMTT build
+        run: hemtt release --no-bin --no-archive
 
       - name: Upload mod
         uses: actions/upload-artifact@v7
         with:
           name: 'mod'
-          path: releases/1.0.0/@intercept
+          path: .hemttout/release
+          include-hidden-files: true
 
   extension-linux:
     runs-on: ubuntu-24.04

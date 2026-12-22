@@ -1,0 +1,13 @@
+name = "Intercept"
+author = "intercept"
+prefix = "intercept"
+mainprefix = "z"
+
+[version]
+major = 1
+minor = 0
+patch = 0
+git_hash = 0
+
+[signing]
+authority = "intercept"
